@@ -1,0 +1,124 @@
+@import "./reset.css";
+
+
+
+
+
+    body {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .wrapper {
+      width: 90%;
+      max-width: 80rem;
+      margin: 0 auto;
+    }
+
+    .cols {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .front {
+      background: linear-gradient(145deg, #0a191e, #031012);
+      border-radius: 1.5rem;
+      padding: 2rem;
+      position: relative;
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .front:hover {
+      transform: scale(1.02);
+    }
+
+    .front::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border: 2px solid #0ff;
+      border-radius: 1.5rem;
+      animation: electric 2s infinite alternate;
+      box-shadow: 0 0 15px #0ff;
+    }
+
+    @keyframes electric {
+      0% {
+        filter: drop-shadow(0 0 5px #0ff) brightness(1);
+      }
+      100% {
+        filter: drop-shadow(0 0 15px #0ff) brightness(1.2);
+      }
+    }
+
+    .inner {
+      text-align: center;
+      color: white;
+      z-index: 1;
+      position: relative;
+    }
+
+    .inner .tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 2rem;
+      padding: 0.5rem 1.5rem;
+      font-size: 0.9rem;
+      font-weight: 300;
+      margin-bottom: 1.5rem;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+
+    .inner h2 {
+      font-size: 2.5rem;
+      font-weight: 600;
+      margin: 1rem 0;
+      text-shadow: 0 0 5px rgba(0, 255, 255, 0.5);
+    }
+
+    .inner p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.7);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .front .inner span {
+      color: rgba(255,255,255,0.5);
+      font-family: "Montserrat", sans-serif;
+      font-weight: 300;
+    }
+
+    .front .inner p {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .front .inner p:after {
+      content: "";
+      width: 4rem;
+      height: 2px;
+      position: absolute;
+      background-color: #C6D4Df;
+      display: block;
+      left: 0;
+      right: 0;
+      margin: 0 auto;
+      bottom: -.75rem;
+    }
